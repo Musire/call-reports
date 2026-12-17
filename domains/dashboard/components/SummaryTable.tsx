@@ -18,7 +18,7 @@ type Props = {
 
 export default function SummaryTable ({ data }: Props) {
     return (
-        <div className="rounded-md border border-border surface-1 max-w-4xl w-full self-end">
+        <div className="flex-1 rounded-md border border-border surface-1 max-w-4xl w-full self-end">
             <Table>
                 <TableHeader>
                     <TableRow className="border-border">

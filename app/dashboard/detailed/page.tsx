@@ -9,7 +9,6 @@ import {
   TableRow
 } from "@/components/ui/table";
 import { useReport } from "@/context/ReportContext";
-import { RefreshButton } from "@/domains/dashboard/components";
 import { processReportData } from "@/lib/dataUtils";
 import { getRowColors } from "@/lib/mathUtils";
 
@@ -31,7 +30,6 @@ export default function ReportTable() {
 
   return (
     <>
-      <RefreshButton />
       <div className="rounded-md border border-border  overflow-x-auto bg-surface-1 ">
         <Table className="border-separate border-spacing-0 max-h-[82dvh]">
           <TableHeader className="w-30 text-else top-0 sticky left-0 bg-surface-1 z-20 shadow-md">

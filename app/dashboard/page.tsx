@@ -1,7 +1,6 @@
 "use client";
 
 import PageSection from "@/components/PageSection";
-import { RefreshButton } from "@/domains/dashboard/components";
 import StatCard from "@/domains/dashboard/components/StatCard";
 import SummaryTable from "@/domains/dashboard/components/SummaryTable";
 import { useTodayReport } from "@/hooks";
@@ -12,7 +11,6 @@ export default function TodayTable() {
 
   return (
     <PageSection className=" ">
-      <RefreshButton />
       {/* Today's Stats Card */}
       <div className="spaced overflow-x-scroll scrollbar-none w-full ">
         <StatCard value={todayTotals.count} variant="calls" />

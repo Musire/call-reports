@@ -1,6 +1,8 @@
+import { ReportProvider } from "@/context/ReportContext";
+import Header from "@/domains/features/header/Header";
+import Navbar from "@/domains/features/navbar/components/Navbar";
 import type { Metadata } from "next";
 import "./globals.css";
-
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -14,10 +16,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" data-scroll-behavior="smooth">
-      <body className="font-poppins text-main bg-background w-dvw h-dvh flex overflow-hidden">
-        {children}
+      <body>
+        <div className="p-6 w-dvw h-dvh bg-background text-main flex flex-col scrollbar-none">
+          <ReportProvider>
+            <Header />
+            {children}
+            <Navbar />
+          </ReportProvider>
+        </div>
       </body>
     </html>
   );
 }
-
